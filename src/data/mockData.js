@@ -1,0 +1,66 @@
+export const mockHackathons = [
+  {
+    id: 1,
+    title: "AI Startup Hackathon Bengaluru",
+    organizer: "Devfolio",
+    prizePool: "₹10,00,000",
+    mode: "Offline",
+    deadline: "2026-06-15",
+    eventDate: "2026-06-20",
+    location: "Bengaluru, India",
+    tracks: ["AI", "GenAI", "SaaS"],
+    technologies: ["React", "Python", "OpenAI"],
+    eligibility: "Open to all",
+    teamSize: "2-4 members",
+    registrationLink: "https://devfolio.co/ai-startup-hack",
+    summary: "Build the next generation of AI startups right here in Bengaluru."
+  },
+  {
+    id: 2,
+    title: "Web3 Developer Sprint",
+    organizer: "Luma",
+    prizePool: "$50,000",
+    mode: "Online",
+    deadline: "2026-07-01",
+    eventDate: "2026-07-10",
+    location: "Online",
+    tracks: ["Web3", "Blockchain", "DeFi"],
+    technologies: ["Solidity", "Next.js"],
+    eligibility: "Global",
+    teamSize: "1-5 members",
+    registrationLink: "https://luma.com/web3-sprint",
+    summary: "A global online hackathon for Web3 developers to build decentralized applications."
+  },
+  {
+    id: 3,
+    title: "MLH Hack Bengaluru",
+    organizer: "Major League Hacking",
+    prizePool: "Swag & Hardware",
+    mode: "Offline",
+    deadline: "2026-05-25",
+    eventDate: "2026-05-30",
+    location: "Bengaluru",
+    tracks: ["Beginner", "Tech", "Hardware"],
+    technologies: ["Any"],
+    eligibility: "Students",
+    teamSize: "1-4 members",
+    registrationLink: "https://mlh.io/hack-bengaluru",
+    summary: "The classic MLH experience brought to Bengaluru. Build anything you want!"
+  },
+  {
+    id: 4,
+    title: "Expired Tech Hack",
+    organizer: "OldHack",
+    prizePool: "$1,000",
+    mode: "Online",
+    deadline: "2025-01-01", // This is explicitly in the past
+    eventDate: "2025-01-10",
+    location: "Online",
+    tracks: ["Tech", "Developer"],
+    technologies: ["Any"],
+    eligibility: "Open to all",
+    teamSize: "1-4 members",
+    registrationLink: "https://expired.tech/hack",
+    summary: "This hackathon has already ended and should not appear in the results."
+  }
+];
